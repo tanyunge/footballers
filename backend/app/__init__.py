@@ -1,0 +1,1 @@
+"""Footballers backend application package."""

@@ -1,0 +1,151 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 247 248 245;
+  --background-rgb: 7 11 10;
+  --muted-rgb: 160 171 163;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    color: rgb(var(--foreground-rgb));
+    background:
+      radial-gradient(circle at top left, rgba(47, 122, 82, 0.22), transparent 28%),
+      radial-gradient(circle at top right, rgba(225, 197, 112, 0.12), transparent 22%),
+      linear-gradient(180deg, rgba(10, 18, 16, 0.96) 0%, rgba(7, 11, 10, 1) 100%);
+    font-family: "Inter", sans-serif;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Space Grotesk", sans-serif;
+  }
+
+  ::selection {
+    background: rgba(84, 184, 126, 0.28);
+    color: rgb(var(--foreground-rgb));
+  }
+}
+
+@layer components {
+  .container-shell {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-shell {
+    @apply py-16 md:py-24;
+  }
+
+  .glass-panel {
+    @apply rounded-[1.75rem] border border-white/10 bg-white/5 backdrop-blur-xl;
+  }
+
+  .soft-card {
+    @apply rounded-[1.5rem] border border-white/10 bg-[#0d1412]/85 shadow-[0_16px_60px_rgba(0,0,0,0.22)];
+  }
+
+  .hero-grid {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-[#54b87e]/20 bg-[#54b87e]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.3em] text-[#9ce0b9];
+  }
+
+  .button-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-[#54b87e] px-6 py-3 font-semibold text-[#07110c] transition-all duration-300 hover:bg-[#6ad48f] hover:shadow-[0_10px_35px_rgba(84,184,126,0.25)];
+  }
+
+  .button-secondary {
+    @apply inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 px-6 py-3 font-semibold text-white transition-all duration-300 hover:border-[#54b87e] hover:bg-white/10;
+  }
+
+  .bubble-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.65rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 9999px;
+    background:
+      radial-gradient(circle at 26% 30%, rgba(255, 255, 255, 0.16), transparent 18%),
+      radial-gradient(circle at 74% 72%, rgba(156, 224, 185, 0.12), transparent 24%),
+      rgba(255, 255, 255, 0.04);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.05),
+      0 8px 24px rgba(0, 0, 0, 0.14);
+    overflow: hidden;
+  }
+
+  .bubble-link::before,
+  .bubble-link::after {
+    content: "";
+    position: absolute;
+    border-radius: 9999px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.16), transparent 70%);
+    pointer-events: none;
+    opacity: 0.6;
+  }
+
+  .bubble-link::before {
+    top: 0.2rem;
+    left: 0.55rem;
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .bubble-link::after {
+    right: 0.8rem;
+    bottom: 0.15rem;
+    width: 0.8rem;
+    height: 0.8rem;
+    opacity: 0.38;
+  }
+
+  .trivia-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(131, 147, 139, 0.48) rgba(255, 255, 255, 0.04);
+    mask-image: linear-gradient(to bottom, transparent 0, black 18px, black calc(100% - 18px), transparent 100%);
+  }
+
+  .trivia-scroll::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .trivia-scroll::-webkit-scrollbar-track {
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.04);
+  }
+
+  .trivia-scroll::-webkit-scrollbar-thumb {
+    border: 2px solid rgba(13, 20, 18, 0.88);
+    border-radius: 9999px;
+    background: rgba(131, 147, 139, 0.5);
+  }
+
+  .trivia-scroll::-webkit-scrollbar-thumb:hover {
+    background: rgba(149, 165, 157, 0.62);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

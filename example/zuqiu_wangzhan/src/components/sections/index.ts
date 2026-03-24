@@ -1,0 +1,12 @@
+export { Hero } from "./Hero";
+export { Testimonials } from "./Testimonials";
+export { LogoWall } from "./LogoWall";
+export { HeroSection } from "./HeroSection";
+export { WhatWeDoSection } from "./WhatWeDoSection";
+export { WhyFootballSection } from "./WhyFootballSection";
+export { SolutionsPreviewSection } from "./SolutionsPreviewSection";
+export { AudienceSection } from "./AudienceSection";
+export { ProductPreviewSection } from "./ProductPreviewSection";
+export { CaseStudiesPreviewSection } from "./CaseStudiesPreviewSection";
+export { InsightsPreviewSection } from "./InsightsPreviewSection";
+export { ContactCTASection } from "./ContactCTASection";

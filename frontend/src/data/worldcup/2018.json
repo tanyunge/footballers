@@ -1,0 +1,75 @@
+{
+  "year": 2018,
+  "host": "Russia",
+  "champion": "France",
+  "runnerUp": "Croatia",
+  "thirdPlace": "Belgium",
+  "fourthPlace": "England",
+  "overview": {
+    "tagline": "A tournament of sharp transitions, set-piece edge, and a new French generation taking the crown.",
+    "summary": "Russia 2018 delivered balance between chaos and structure. Croatia built one of the great underdog finals runs, Belgium produced perhaps their strongest modern tournament, and France combined depth, pace, and efficiency to lift the trophy.",
+    "stats": [
+      { "label": "Teams", "value": "32" },
+      { "label": "Matches", "value": "64" },
+      { "label": "Goals", "value": "169" },
+      { "label": "Top Scorer", "value": "Harry Kane (6)" }
+    ]
+  },
+  "knockoutRounds": [
+    {
+      "name": "Round of 16",
+      "shortName": "R16",
+      "matches": [
+        { "id": "2018-r16-1", "homeTeam": "France", "awayTeam": "Argentina", "homeScore": 4, "awayScore": 3, "winner": "France", "venue": "Kazan", "date": "2018-06-30", "notes": ["Kylian Mbappe exploded into the tournament."] },
+        { "id": "2018-r16-2", "homeTeam": "Uruguay", "awayTeam": "Portugal", "homeScore": 2, "awayScore": 1, "winner": "Uruguay", "venue": "Sochi", "date": "2018-06-30", "notes": ["Cavani scored both Uruguayan goals."] },
+        { "id": "2018-r16-3", "homeTeam": "Spain", "awayTeam": "Russia", "homeScore": 1, "awayScore": 1, "winner": "Russia", "venue": "Moscow", "date": "2018-07-01", "notes": ["Russia won the shootout 4-3."] },
+        { "id": "2018-r16-4", "homeTeam": "Croatia", "awayTeam": "Denmark", "homeScore": 1, "awayScore": 1, "winner": "Croatia", "venue": "Nizhny Novgorod", "date": "2018-07-01", "notes": ["Croatia advanced on penalties, 3-2."] },
+        { "id": "2018-r16-5", "homeTeam": "Brazil", "awayTeam": "Mexico", "homeScore": 2, "awayScore": 0, "winner": "Brazil", "venue": "Samara", "date": "2018-07-02", "notes": ["Neymar scored and assisted."] },
+        { "id": "2018-r16-6", "homeTeam": "Belgium", "awayTeam": "Japan", "homeScore": 3, "awayScore": 2, "winner": "Belgium", "venue": "Rostov-on-Don", "date": "2018-07-02", "notes": ["Belgium completed a dramatic late comeback."] },
+        { "id": "2018-r16-7", "homeTeam": "Sweden", "awayTeam": "Switzerland", "homeScore": 1, "awayScore": 0, "winner": "Sweden", "venue": "Saint Petersburg", "date": "2018-07-03", "notes": ["Sweden stayed compact and efficient."] },
+        { "id": "2018-r16-8", "homeTeam": "Colombia", "awayTeam": "England", "homeScore": 1, "awayScore": 1, "winner": "England", "venue": "Moscow", "date": "2018-07-03", "notes": ["England won a World Cup shootout for the first time."] }
+      ]
+    },
+    {
+      "name": "Quarter-finals",
+      "shortName": "QF",
+      "matches": [
+        { "id": "2018-qf-1", "homeTeam": "Uruguay", "awayTeam": "France", "homeScore": 0, "awayScore": 2, "winner": "France", "venue": "Nizhny Novgorod", "date": "2018-07-06", "notes": ["France controlled the second half."] },
+        { "id": "2018-qf-2", "homeTeam": "Brazil", "awayTeam": "Belgium", "homeScore": 1, "awayScore": 2, "winner": "Belgium", "venue": "Kazan", "date": "2018-07-06", "notes": ["Belgium's transition game was devastating."] },
+        { "id": "2018-qf-3", "homeTeam": "Sweden", "awayTeam": "England", "homeScore": 0, "awayScore": 2, "winner": "England", "venue": "Samara", "date": "2018-07-07", "notes": ["England's set-piece strength showed again."] },
+        { "id": "2018-qf-4", "homeTeam": "Russia", "awayTeam": "Croatia", "homeScore": 2, "awayScore": 2, "winner": "Croatia", "venue": "Sochi", "date": "2018-07-07", "notes": ["Croatia won another shootout, 4-3."] }
+      ]
+    },
+    {
+      "name": "Semi-finals",
+      "shortName": "SF",
+      "matches": [
+        { "id": "2018-sf-1", "homeTeam": "France", "awayTeam": "Belgium", "homeScore": 1, "awayScore": 0, "winner": "France", "venue": "Saint Petersburg", "date": "2018-07-10", "notes": ["Samuel Umtiti's goal sent France through."] },
+        { "id": "2018-sf-2", "homeTeam": "Croatia", "awayTeam": "England", "homeScore": 2, "awayScore": 1, "winner": "Croatia", "venue": "Moscow", "date": "2018-07-11", "notes": ["Croatia came through extra time again."] }
+      ]
+    },
+    {
+      "name": "Finals",
+      "shortName": "Finals",
+      "matches": [
+        { "id": "2018-third-place", "homeTeam": "Belgium", "awayTeam": "England", "homeScore": 2, "awayScore": 0, "winner": "Belgium", "venue": "Saint Petersburg", "date": "2018-07-14", "notes": ["Belgium secured their best World Cup finish."] },
+        { "id": "2018-final", "homeTeam": "France", "awayTeam": "Croatia", "homeScore": 4, "awayScore": 2, "winner": "France", "venue": "Moscow", "date": "2018-07-15", "notes": ["France were clinical in the final moments of each phase."] }
+      ]
+    }
+  ],
+  "stadiums": [
+    { "name": "Luzhniki Stadium", "city": "Moscow", "capacity": "78,011", "notableMatch": "Final: France 4-2 Croatia" },
+    { "name": "Saint Petersburg Stadium", "city": "Saint Petersburg", "capacity": "64,468", "notableMatch": "Semi-final: France 1-0 Belgium" },
+    { "name": "Fisht Stadium", "city": "Sochi", "capacity": "44,287", "notableMatch": "Quarter-final: Russia 2-2 Croatia" }
+  ],
+  "topScorers": [
+    { "player": "Harry Kane", "team": "England", "goals": 6 },
+    { "player": "Antoine Griezmann", "team": "France", "goals": 4 },
+    { "player": "Romelu Lukaku", "team": "Belgium", "goals": 4 }
+  ],
+  "iconicMoments": [
+    { "title": "Mbappe's breakout", "stage": "Round of 16", "description": "France's teenage forward tore through Argentina and became one of the faces of the tournament." },
+    { "title": "Belgium's full-pitch winner", "stage": "Round of 16", "description": "A last-gasp counterattack against Japan produced one of the cleanest late team goals in World Cup memory." },
+    { "title": "Croatia's extra-time resilience", "stage": "Knockout rounds", "description": "Croatia repeatedly absorbed pressure and kept finding emotional reserves on the road to the final." }
+  ]
+}

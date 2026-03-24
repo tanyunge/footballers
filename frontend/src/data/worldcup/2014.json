@@ -1,0 +1,75 @@
+{
+  "year": 2014,
+  "host": "Brazil",
+  "champion": "Germany",
+  "runnerUp": "Argentina",
+  "thirdPlace": "Netherlands",
+  "fourthPlace": "Brazil",
+  "overview": {
+    "tagline": "A tournament of attacking surges, emotional collapses, and one immortal semi-final.",
+    "summary": "Brazil 2014 felt fast, volatile, and unforgettable. Germany finished the month with control and clarity, but the tournament is also remembered for James Rodriguez's breakout, Costa Rica's run, and the 7-1 semi-final that permanently altered World Cup memory.",
+    "stats": [
+      { "label": "Teams", "value": "32" },
+      { "label": "Matches", "value": "64" },
+      { "label": "Goals", "value": "171" },
+      { "label": "Top Scorer", "value": "James Rodriguez (6)" }
+    ]
+  },
+  "knockoutRounds": [
+    {
+      "name": "Round of 16",
+      "shortName": "R16",
+      "matches": [
+        { "id": "2014-r16-1", "homeTeam": "Brazil", "awayTeam": "Chile", "homeScore": 1, "awayScore": 1, "winner": "Brazil", "venue": "Belo Horizonte", "date": "2014-06-28", "notes": ["Brazil advanced on penalties, 3-2."] },
+        { "id": "2014-r16-2", "homeTeam": "Colombia", "awayTeam": "Uruguay", "homeScore": 2, "awayScore": 0, "winner": "Colombia", "venue": "Rio de Janeiro", "date": "2014-06-28", "notes": ["James Rodriguez scored twice."] },
+        { "id": "2014-r16-3", "homeTeam": "Netherlands", "awayTeam": "Mexico", "homeScore": 2, "awayScore": 1, "winner": "Netherlands", "venue": "Fortaleza", "date": "2014-06-29", "notes": ["Late Dutch turnaround in the heat."] },
+        { "id": "2014-r16-4", "homeTeam": "Costa Rica", "awayTeam": "Greece", "homeScore": 1, "awayScore": 1, "winner": "Costa Rica", "venue": "Recife", "date": "2014-06-29", "notes": ["Costa Rica won the shootout 5-3."] },
+        { "id": "2014-r16-5", "homeTeam": "France", "awayTeam": "Nigeria", "homeScore": 2, "awayScore": 0, "winner": "France", "venue": "Brasilia", "date": "2014-06-30", "notes": ["France finished strongly in the final stretch."] },
+        { "id": "2014-r16-6", "homeTeam": "Germany", "awayTeam": "Algeria", "homeScore": 2, "awayScore": 1, "winner": "Germany", "venue": "Porto Alegre", "date": "2014-06-30", "notes": ["Germany needed extra time."] },
+        { "id": "2014-r16-7", "homeTeam": "Argentina", "awayTeam": "Switzerland", "homeScore": 1, "awayScore": 0, "winner": "Argentina", "venue": "Sao Paulo", "date": "2014-07-01", "notes": ["Di Maria scored in extra time."] },
+        { "id": "2014-r16-8", "homeTeam": "Belgium", "awayTeam": "United States", "homeScore": 2, "awayScore": 1, "winner": "Belgium", "venue": "Salvador", "date": "2014-07-01", "notes": ["Tim Howard's display became iconic despite defeat."] }
+      ]
+    },
+    {
+      "name": "Quarter-finals",
+      "shortName": "QF",
+      "matches": [
+        { "id": "2014-qf-1", "homeTeam": "Brazil", "awayTeam": "Colombia", "homeScore": 2, "awayScore": 1, "winner": "Brazil", "venue": "Fortaleza", "date": "2014-07-04", "notes": ["Neymar's tournament ended with injury."] },
+        { "id": "2014-qf-2", "homeTeam": "France", "awayTeam": "Germany", "homeScore": 0, "awayScore": 1, "winner": "Germany", "venue": "Rio de Janeiro", "date": "2014-07-04", "notes": ["Mats Hummels scored the winner."] },
+        { "id": "2014-qf-3", "homeTeam": "Netherlands", "awayTeam": "Costa Rica", "homeScore": 0, "awayScore": 0, "winner": "Netherlands", "venue": "Salvador", "date": "2014-07-05", "notes": ["Netherlands won the shootout 4-3."] },
+        { "id": "2014-qf-4", "homeTeam": "Argentina", "awayTeam": "Belgium", "homeScore": 1, "awayScore": 0, "winner": "Argentina", "venue": "Brasilia", "date": "2014-07-05", "notes": ["Argentina defended their lead with discipline."] }
+      ]
+    },
+    {
+      "name": "Semi-finals",
+      "shortName": "SF",
+      "matches": [
+        { "id": "2014-sf-1", "homeTeam": "Brazil", "awayTeam": "Germany", "homeScore": 1, "awayScore": 7, "winner": "Germany", "venue": "Belo Horizonte", "date": "2014-07-08", "notes": ["One of the most shocking results in football history."] },
+        { "id": "2014-sf-2", "homeTeam": "Netherlands", "awayTeam": "Argentina", "homeScore": 0, "awayScore": 0, "winner": "Argentina", "venue": "Sao Paulo", "date": "2014-07-09", "notes": ["Argentina won the shootout 4-2."] }
+      ]
+    },
+    {
+      "name": "Finals",
+      "shortName": "Finals",
+      "matches": [
+        { "id": "2014-third-place", "homeTeam": "Brazil", "awayTeam": "Netherlands", "homeScore": 0, "awayScore": 3, "winner": "Netherlands", "venue": "Brasilia", "date": "2014-07-12", "notes": ["The hosts ended on another painful note."] },
+        { "id": "2014-final", "homeTeam": "Germany", "awayTeam": "Argentina", "homeScore": 1, "awayScore": 0, "winner": "Germany", "venue": "Rio de Janeiro", "date": "2014-07-13", "notes": ["Mario Gotze decided the final in extra time."] }
+      ]
+    }
+  ],
+  "stadiums": [
+    { "name": "Maracana", "city": "Rio de Janeiro", "capacity": "74,738", "notableMatch": "Final: Germany 1-0 Argentina" },
+    { "name": "Mineirao", "city": "Belo Horizonte", "capacity": "58,259", "notableMatch": "Semi-final: Brazil 1-7 Germany" },
+    { "name": "Arena Corinthians", "city": "Sao Paulo", "capacity": "62,601", "notableMatch": "Opening match: Brazil 3-1 Croatia" }
+  ],
+  "topScorers": [
+    { "player": "James Rodriguez", "team": "Colombia", "goals": 6 },
+    { "player": "Thomas Muller", "team": "Germany", "goals": 5 },
+    { "player": "Neymar", "team": "Brazil", "goals": 4 }
+  ],
+  "iconicMoments": [
+    { "title": "The 7-1 shock", "stage": "Semi-final", "description": "Germany dismantled Brazil in a result that instantly became part of football folklore." },
+    { "title": "James announces himself", "stage": "Round of 16", "description": "James Rodriguez's volley against Uruguay became one of the tournament's defining goals." },
+    { "title": "Gotze ends the final", "stage": "Final", "description": "A chest control and left-foot finish delivered Germany the trophy in extra time." }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "year": 2022,
+  "host": "Qatar",
+  "champion": "Argentina",
+  "runnerUp": "France",
+  "thirdPlace": "Croatia",
+  "fourthPlace": "Morocco",
+  "overview": {
+    "tagline": "A compact tournament that built toward one of the greatest World Cup finals ever played.",
+    "summary": "Qatar 2022 compressed the calendar but not the drama. Morocco became the first African semi-finalist, Argentina and France delivered a final for the ages, and Lionel Messi completed the one trophy arc that had shaped his international legacy.",
+    "stats": [
+      { "label": "Teams", "value": "32" },
+      { "label": "Matches", "value": "64" },
+      { "label": "Goals", "value": "172" },
+      { "label": "Top Scorer", "value": "Kylian Mbappe (8)" }
+    ]
+  },
+  "knockoutRounds": [
+    {
+      "name": "Round of 16",
+      "shortName": "R16",
+      "matches": [
+        { "id": "2022-r16-1", "homeTeam": "Netherlands", "awayTeam": "United States", "homeScore": 3, "awayScore": 1, "winner": "Netherlands", "venue": "Khalifa International Stadium", "date": "2022-12-03", "notes": ["Dutch movement and finishing proved too sharp."] },
+        { "id": "2022-r16-2", "homeTeam": "Argentina", "awayTeam": "Australia", "homeScore": 2, "awayScore": 1, "winner": "Argentina", "venue": "Ahmad bin Ali Stadium", "date": "2022-12-03", "notes": ["Messi marked his 1000th senior appearance with a goal."] },
+        { "id": "2022-r16-3", "homeTeam": "France", "awayTeam": "Poland", "homeScore": 3, "awayScore": 1, "winner": "France", "venue": "Al Thumama Stadium", "date": "2022-12-04", "notes": ["Mbappe scored twice in a devastating display."] },
+        { "id": "2022-r16-4", "homeTeam": "England", "awayTeam": "Senegal", "homeScore": 3, "awayScore": 0, "winner": "England", "venue": "Al Bayt Stadium", "date": "2022-12-04", "notes": ["England's transition play opened the game up."] },
+        { "id": "2022-r16-5", "homeTeam": "Japan", "awayTeam": "Croatia", "homeScore": 1, "awayScore": 1, "winner": "Croatia", "venue": "Al Janoub Stadium", "date": "2022-12-05", "notes": ["Croatia won the shootout 3-1."] },
+        { "id": "2022-r16-6", "homeTeam": "Brazil", "awayTeam": "South Korea", "homeScore": 4, "awayScore": 1, "winner": "Brazil", "venue": "Stadium 974", "date": "2022-12-05", "notes": ["Brazil effectively ended the tie in the first half."] },
+        { "id": "2022-r16-7", "homeTeam": "Morocco", "awayTeam": "Spain", "homeScore": 0, "awayScore": 0, "winner": "Morocco", "venue": "Education City Stadium", "date": "2022-12-06", "notes": ["Morocco won the shootout 3-0."] },
+        { "id": "2022-r16-8", "homeTeam": "Portugal", "awayTeam": "Switzerland", "homeScore": 6, "awayScore": 1, "winner": "Portugal", "venue": "Lusail Stadium", "date": "2022-12-06", "notes": ["Goncalo Ramos scored a hat-trick."] }
+      ]
+    },
+    {
+      "name": "Quarter-finals",
+      "shortName": "QF",
+      "matches": [
+        { "id": "2022-qf-1", "homeTeam": "Croatia", "awayTeam": "Brazil", "homeScore": 1, "awayScore": 1, "winner": "Croatia", "venue": "Education City Stadium", "date": "2022-12-09", "notes": ["Croatia won the shootout 4-2."] },
+        { "id": "2022-qf-2", "homeTeam": "Netherlands", "awayTeam": "Argentina", "homeScore": 2, "awayScore": 2, "winner": "Argentina", "venue": "Lusail Stadium", "date": "2022-12-09", "notes": ["Argentina advanced on penalties, 4-3."] },
+        { "id": "2022-qf-3", "homeTeam": "Morocco", "awayTeam": "Portugal", "homeScore": 1, "awayScore": 0, "winner": "Morocco", "venue": "Al Thumama Stadium", "date": "2022-12-10", "notes": ["Morocco became the first African semi-finalist."] },
+        { "id": "2022-qf-4", "homeTeam": "England", "awayTeam": "France", "homeScore": 1, "awayScore": 2, "winner": "France", "venue": "Al Bayt Stadium", "date": "2022-12-10", "notes": ["France survived one of the toughest tests of the tournament."] }
+      ]
+    },
+    {
+      "name": "Semi-finals",
+      "shortName": "SF",
+      "matches": [
+        { "id": "2022-sf-1", "homeTeam": "Argentina", "awayTeam": "Croatia", "homeScore": 3, "awayScore": 0, "winner": "Argentina", "venue": "Lusail Stadium", "date": "2022-12-13", "notes": ["Argentina's control sharpened after the opener."] },
+        { "id": "2022-sf-2", "homeTeam": "France", "awayTeam": "Morocco", "homeScore": 2, "awayScore": 0, "winner": "France", "venue": "Al Bayt Stadium", "date": "2022-12-14", "notes": ["Morocco's run ended with admiration intact."] }
+      ]
+    },
+    {
+      "name": "Finals",
+      "shortName": "Finals",
+      "matches": [
+        { "id": "2022-third-place", "homeTeam": "Croatia", "awayTeam": "Morocco", "homeScore": 2, "awayScore": 1, "winner": "Croatia", "venue": "Khalifa International Stadium", "date": "2022-12-17", "notes": ["Croatia finished another elite World Cup run with a medal."] },
+        { "id": "2022-final", "homeTeam": "Argentina", "awayTeam": "France", "homeScore": 3, "awayScore": 3, "winner": "Argentina", "venue": "Lusail Stadium", "date": "2022-12-18", "notes": ["Argentina won the shootout 4-2 after one of the greatest finals ever played."] }
+      ]
+    }
+  ],
+  "stadiums": [
+    { "name": "Lusail Stadium", "city": "Lusail", "capacity": "88,966", "notableMatch": "Final: Argentina 3-3 France" },
+    { "name": "Al Bayt Stadium", "city": "Al Khor", "capacity": "68,895", "notableMatch": "Semi-final: France 2-0 Morocco" },
+    { "name": "Education City Stadium", "city": "Al Rayyan", "capacity": "44,667", "notableMatch": "Quarter-final: Croatia 1-1 Brazil" }
+  ],
+  "topScorers": [
+    { "player": "Kylian Mbappe", "team": "France", "goals": 8 },
+    { "player": "Lionel Messi", "team": "Argentina", "goals": 7 },
+    { "player": "Julian Alvarez", "team": "Argentina", "goals": 4 }
+  ],
+  "iconicMoments": [
+    { "title": "Morocco's barrier-breaking run", "stage": "Quarter-final", "description": "Morocco's win over Portugal made them the first African team ever to reach a World Cup semi-final." },
+    { "title": "Messi completes the arc", "stage": "Final", "description": "Argentina's win gave Messi the trophy that had hovered over every World Cup conversation around him." },
+    { "title": "Mbappe's final hat-trick", "stage": "Final", "description": "Mbappe almost dragged France back from collapse with one of the fiercest final performances ever seen." }
+  ]
+}
