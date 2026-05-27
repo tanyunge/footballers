@@ -99,6 +99,10 @@ export default function Footer() {
                 </div>
               </div>
             </div>
+            <div className="max-w-sm space-y-1 rounded-[0.65rem] border border-[#28c963]/55 bg-[#0b1612] px-3.5 py-3 text-xs leading-5 text-[#8f9c95]">
+              <p>The website is created by Ezone NeoTech Limited</p>
+              <p>Registration number: 78288246-000-06-25-5</p>
+            </div>
           </div>
 
           <div>
